@@ -1,6 +1,6 @@
 # Sira jiraminɛn
 
-> Nin sɛbɛn in dilanna otomatiki la · 2026-10-25 20:42 UTC
+> Nin sɛbɛn in dilanna otomatiki la · 2026-10-25 20:54 UTC
 
 | Version | État | Progression | Issues | waati laban |
 |---|---|---|---|---|
@@ -8,7 +8,8 @@
 | [v0.1.0](https://github.com/Nyema-R-D/DesSys/milestone/2) | A bɔra | ■■■■■■■■■■ 100 % | 0 dayɛlɛlen · 11 datugulen | 2026-11-30 |
 | [v0.2.0](https://github.com/Nyema-R-D/DesSys/milestone/3) | A bɔra | ■■■■■■■■■■ 100 % | 0 dayɛlɛlen · 6 datugulen | 2027-01-31 |
 | [v0.3.0](https://github.com/Nyema-R-D/DesSys/milestone/4) | A bɔra | ■■■■■■■■■■ 100 % | 0 dayɛlɛlen · 3 datugulen | 2027-03-31 |
-| [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) | A labɛnnen don | □□□□□□□□□□ 0 % | 7 dayɛlɛlen · 0 datugulen | 2027-06-30 |
+| [v0.4.0](https://github.com/Nyema-R-D/DesSys/milestone/6) | A labɛnnen don | □□□□□□□□□□ 0 % | 3 dayɛlɛlen · 0 datugulen | 2026-10-31 |
+| [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) | A labɛnnen don | □□□□□□□□□□ 0 % | 4 dayɛlɛlen · 0 datugulen | 2027-06-30 |
 
 ### v0.0.1
 
@@ -25,6 +26,10 @@ Applications métier · Baarakɛ app — composants de données et de feedback p
 ### v0.3.0
 
 Multi-framework — @nyema-r-d/vue sur les mêmes tokens et CSS.
+
+### v0.4.0
+
+Préparation 1.0 · 1.0 labɛnni — audit de contraste automatisé, politique de dépréciation outillée, parité Vue complète. La 1.0 reste conditionnée aux décisions des fondateurs (#20, #21, #41) et à la relecture du bamanankan (#23).
 
 ### v1.0.0
 
