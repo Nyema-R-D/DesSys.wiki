@@ -1,10 +1,10 @@
 # Sira jiraminɛn
 
-> Nin sɛbɛn in dilanna otomatiki la · 2026-10-25 19:10 UTC
+> Nin sɛbɛn in dilanna otomatiki la · 2026-10-25 19:12 UTC
 
 | Version | État | Progression | Issues | waati laban |
 |---|---|---|---|---|
-| [v0.0.1](https://github.com/Nyema-R-D/DesSys/milestone/1) | A bɛ ka kɛ | ■■■■■■■■■■ 100 % | 0 dayɛlɛlen · 7 datugulen | 2026-10-26 |
+| [v0.0.1](https://github.com/Nyema-R-D/DesSys/milestone/1) | A bɔra | ■■■■■■■■■■ 100 % | 0 dayɛlɛlen · 7 datugulen | 2026-10-26 |
 | [v0.1.0](https://github.com/Nyema-R-D/DesSys/milestone/2) | A labɛnnen don | □□□□□□□□□□ 0 % | 8 dayɛlɛlen · 0 datugulen | 2026-11-30 |
 | [v0.2.0](https://github.com/Nyema-R-D/DesSys/milestone/3) | A labɛnnen don | □□□□□□□□□□ 0 % | 4 dayɛlɛlen · 0 datugulen | 2027-01-31 |
 | [v0.3.0](https://github.com/Nyema-R-D/DesSys/milestone/4) | A labɛnnen don | □□□□□□□□□□ 0 % | 1 dayɛlɛlen · 0 datugulen | 2027-03-31 |

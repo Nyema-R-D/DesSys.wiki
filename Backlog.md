@@ -1,17 +1,6 @@
 # Backlog
 
-> Page générée automatiquement · 2026-10-25 19:10 UTC
-
-## [v0.0.1](https://github.com/Nyema-R-D/DesSys/milestone/1) — ■■■■■■■■■■ 100 %
-
-Amorçage · Daminɛ — tokens issus de Claude Design, composants fondamentaux, page de référence, configuration partagée, CI/CD, versionnage et documentation FR/BM.
-
-- [x] [#5](https://github.com/Nyema-R-D/DesSys/issues/5) ci: pipeline CI/CD, versionnage et publication automatisés · `type:ci` `area:repo` `priority:high`
-- [x] [#3](https://github.com/Nyema-R-D/DesSys/issues/3) feat(reference): page de référence « Design System.dc.html » · `type:feat` `area:reference` `priority:high`
-- [x] [#2](https://github.com/Nyema-R-D/DesSys/issues/2) feat(react): composants fondamentaux · `type:feat` `area:react` `priority:high`
-- [x] [#1](https://github.com/Nyema-R-D/DesSys/issues/1) feat(tokens): tokens NYEMA issus de Claude Design · `type:feat` `area:tokens` `priority:high`
-- [x] [#6](https://github.com/Nyema-R-D/DesSys/issues/6) docs: README, contribution et wiki en français et bamanankan · `type:docs` `area:repo` `i18n:bm` `priority:medium`
-- [x] [#4](https://github.com/Nyema-R-D/DesSys/issues/4) feat(config): configuration partagée TypeScript, ESLint, Prettier, Commitlint · `type:feat` `area:config` `priority:medium`
+> Page générée automatiquement · 2026-10-25 19:12 UTC
 
 ## [v0.1.0](https://github.com/Nyema-R-D/DesSys/milestone/2) — □□□□□□□□□□ 0 %
 
