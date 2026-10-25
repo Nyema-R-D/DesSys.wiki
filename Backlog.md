@@ -1,15 +1,15 @@
 # Backlog
 
-> Page générée automatiquement · 2026-10-25 20:09 UTC
+> Page générée automatiquement · 2026-10-25 20:21 UTC
 
-## [v0.2.0](https://github.com/Nyema-R-D/DesSys/milestone/3) — □□□□□□□□□□ 0 %
+## [v0.2.0](https://github.com/Nyema-R-D/DesSys/milestone/3) — ■■■■■■■■■■ 100 %
 
 Applications métier · Baarakɛ app — composants de données et de feedback pour les apps et outils internes, mode hors ligne.
 
-- [ ] [#17](https://github.com/Nyema-R-D/DesSys/issues/17) feat(react): indicateur de connexion et de synchronisation hors ligne · `type:feat` `area:react` `priority:high`
-- [ ] [#16](https://github.com/Nyema-R-D/DesSys/issues/16) feat(react): Table et liste de données · `type:feat` `area:react` `priority:medium`
-- [ ] [#15](https://github.com/Nyema-R-D/DesSys/issues/15) feat(react): Tabs, Dialog et Toast · `type:feat` `area:react` `priority:medium`
-- [ ] [#18](https://github.com/Nyema-R-D/DesSys/issues/18) feat(react): icônes Lucide · `type:feat` `area:react` `priority:low`
+- [x] [#17](https://github.com/Nyema-R-D/DesSys/issues/17) feat(react): indicateur de connexion et de synchronisation hors ligne · `type:feat` `area:react` `priority:high`
+- [x] [#16](https://github.com/Nyema-R-D/DesSys/issues/16) feat(react): Table et liste de données · `type:feat` `area:react` `priority:medium`
+- [x] [#15](https://github.com/Nyema-R-D/DesSys/issues/15) feat(react): Tabs, Dialog et Toast · `type:feat` `area:react` `priority:medium`
+- [x] [#18](https://github.com/Nyema-R-D/DesSys/issues/18) feat(react): icônes Lucide · `type:feat` `area:react` `priority:low`
 
 ## [v0.3.0](https://github.com/Nyema-R-D/DesSys/milestone/4) — □□□□□□□□□□ 0 %
 
