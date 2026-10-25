@@ -1,8 +1,8 @@
 # Baara tɔw
 
-> Nin sɛbɛn in dilanna otomatiki la · 2026-10-25 19:50 UTC
+> Nin sɛbɛn in dilanna otomatiki la · 2026-10-25 19:51 UTC
 
-## [v0.1.0](https://github.com/Nyema-R-D/DesSys/milestone/2) — ■■■■■■■■■■ 100 %
+## [v0.1.0](https://github.com/Nyema-R-D/DesSys/milestone/2) — ■■■■■■■■■□ 91 %
 
 Site officiel · Site fɔlɔ — composants de la page d'accueil (Site NYEMA.dc.html), polices auto-hébergées, tests a11y et visuels en CI.
 
