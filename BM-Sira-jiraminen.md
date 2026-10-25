@@ -1,0 +1,31 @@
+# Sira jiraminɛn
+
+> Nin sɛbɛn in dilanna otomatiki la · 2026-10-25 18:34 UTC
+
+| Version | État | Progression | Issues | waati laban |
+|---|---|---|---|---|
+| [v0.0.1](https://github.com/Nyema-R-D/DesSys/milestone/1) | A bɛ ka kɛ | ■■■■■■■■■■ 100 % | 0 dayɛlɛlen · 7 datugulen | 2026-10-26 |
+| [v0.1.0](https://github.com/Nyema-R-D/DesSys/milestone/2) | A labɛnnen don | □□□□□□□□□□ 0 % | 8 dayɛlɛlen · 0 datugulen | 2026-11-30 |
+| [v0.2.0](https://github.com/Nyema-R-D/DesSys/milestone/3) | A labɛnnen don | □□□□□□□□□□ 0 % | 4 dayɛlɛlen · 0 datugulen | 2027-01-31 |
+| [v0.3.0](https://github.com/Nyema-R-D/DesSys/milestone/4) | A labɛnnen don | □□□□□□□□□□ 0 % | 1 dayɛlɛlen · 0 datugulen | 2027-03-31 |
+| [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) | A labɛnnen don | □□□□□□□□□□ 0 % | 5 dayɛlɛlen · 0 datugulen | 2027-06-30 |
+
+### v0.0.1
+
+Amorçage · Daminɛ — tokens issus de Claude Design, composants fondamentaux, page de référence, configuration partagée, CI/CD, versionnage et documentation FR/BM.
+
+### v0.1.0
+
+Site officiel · Site fɔlɔ — composants de la page d'accueil (Site NYEMA.dc.html), polices auto-hébergées, tests a11y et visuels en CI.
+
+### v0.2.0
+
+Applications métier · Baarakɛ app — composants de données et de feedback pour les apps et outils internes, mode hors ligne.
+
+### v0.3.0
+
+Multi-framework — @nyema-r-d/vue sur les mêmes tokens et CSS.
+
+### v1.0.0
+
+Stable · A sabatilen — marque validée par les fondateurs, bamanankan relu, contrastes audités, politique de dépréciation.
