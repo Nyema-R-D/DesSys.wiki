@@ -1,13 +1,12 @@
 # Backlog
 
-> Page générée automatiquement · 2026-10-25 19:15 UTC
+> Page générée automatiquement · 2026-10-25 19:17 UTC
 
-## [v0.1.0](https://github.com/Nyema-R-D/DesSys/milestone/2) — ■□□□□□□□□□ 11 %
+## [v0.1.0](https://github.com/Nyema-R-D/DesSys/milestone/2) — ■□□□□□□□□□ 13 %
 
 Site officiel · Site fɔlɔ — composants de la page d'accueil (Site NYEMA.dc.html), polices auto-hébergées, tests a11y et visuels en CI.
 
 - [ ] [#13](https://github.com/Nyema-R-D/DesSys/issues/13) ci: tests d'accessibilité automatisés des stories · `type:ci` `a11y` `priority:high`
-- [ ] [#11](https://github.com/Nyema-R-D/DesSys/issues/11) feat(reference): implémenter « Site NYEMA.dc.html » · `type:feat` `area:reference` `priority:high`
 - [ ] [#8](https://github.com/Nyema-R-D/DesSys/issues/8) feat(react): hero avec grille de signaux animée · `type:feat` `area:react` `priority:high`
 - [ ] [#7](https://github.com/Nyema-R-D/DesSys/issues/7) feat(react): en-tête et navigation du site · `type:feat` `area:react` `priority:high`
 - [ ] [#14](https://github.com/Nyema-R-D/DesSys/issues/14) ci: régression visuelle · `type:ci` `area:react` `priority:medium`
