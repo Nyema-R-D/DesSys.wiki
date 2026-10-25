@@ -21,7 +21,7 @@ Source : `packages/tokens/src/tokens.json`. Le build génère `tokens.css`, `ind
 
 ## Tokens sémantiques (par thème)
 
-`--surface-page`, `--surface-raised`, `--surface-inverse`, `--surface-disabled`, `--text-primary`, `--text-secondary`, `--text-tertiary`, `--text-inverse`, `--text-on-accent`, `--line-hairline`, `--line-subtle`, `--line-strong`, `--line-contrast`, `--accent`, `--accent-hover`, `--accent-text`, `--danger`, `--status-research`, `--status-prototype`, `--status-pilot`, `--status-available`.
+`--surface-page`, `--surface-raised`, `--surface-inverse`, `--surface-disabled`, `--text-primary`, `--text-secondary`, `--text-tertiary`, `--text-inverse`, `--text-on-accent`, `--line-hairline`, `--line-subtle`, `--line-strong`, `--line-contrast`, `--line-control`, `--accent`, `--accent-hover`, `--accent-text`, `--danger`, `--status-research`, `--status-prototype`, `--status-pilot`, `--status-available`.
 
 Les couleurs de statut sont assombries en thème papier (#3D6FB8, #A07A16, #C24A1C, #2E9E62) pour rester visibles sur fond clair (contraste ≥ 3:1).
 
@@ -29,18 +29,20 @@ Utilisez toujours les tokens sémantiques dans les composants : ils changent ave
 
 ## Typographie
 
-| Token            | Valeur                                                  |
-| ---------------- | ------------------------------------------------------- |
-| `--type-display` | 600 clamp(48px, 8.4vw, 128px)/0.92                      |
-| `--type-h1`      | 600 clamp(40px, 5vw, 72px)/1                            |
-| `--type-h2`      | 600 clamp(30px, 3.4vw, 48px)/1.05                       |
-| `--type-h3`      | 600 24px/1.2                                            |
-| `--type-body-lg` | 400 20px/1.5                                            |
-| `--type-body`    | 400 17px/1.55                                           |
-| `--type-small`   | 400 14px/1.5                                            |
-| `--type-label`   | 500 12px/1.3 mono, `--tracking-label` .08em, majuscules |
+Échelle de la page de référence, validée par les fondateurs (#21).
 
-Chasse (`font-stretch`) : `--stretch-display` 118 %, `--stretch-heading` 110 %, `--stretch-title` 108 %, `--stretch-body` 100 %.
+| Token            | Valeur                             | Usage                                                                                      |
+| ---------------- | ---------------------------------- | ------------------------------------------------------------------------------------------ |
+| `--type-display` | 600 clamp(48px, 8.2vw, 124px)/0.92 | Titre d'ouverture (Hero) — avec `--stretch-headline` 112 %, `--tracking-headline` −0,025em |
+| `--type-h1`      | 600 clamp(40px, 5.6vw, 84px)/0.95  | Titre de page, titre de contact — 112 %, −0,025em                                          |
+| `--type-h2`      | 600 clamp(32px, 4vw, 56px)/1       | Titre de section — `--stretch-heading` 110 %, `--tracking-heading` −0,02em                 |
+| `--type-h3`      | 600 26px/1.1                       | Titre de carte, de modale — `--stretch-title` 108 %                                        |
+| `--type-body-lg` | 400 20px/1.5                       | Accroche                                                                                   |
+| `--type-body`    | 400 17px/1.55                      | Texte courant                                                                              |
+| `--type-small`   | 400 14px/1.5                       | Texte secondaire                                                                           |
+| `--type-label`   | 500 12px/1.3 mono                  | Labels, majuscules, `--tracking-label` .08em                                               |
+
+Chasse : `--stretch-display` 118 % (logotype), `--stretch-headline` 112 %, `--stretch-heading` 110 %, `--stretch-title` 108 %, `--stretch-body` 100 %.
 
 ## Espacement, formes, mouvement
 
@@ -57,6 +59,6 @@ Audités automatiquement par `packages/tokens/test/contrast.test.mjs` (échec de
 
 - **Texte (1.4.3, ≥ 4,5:1)** : `text-primary`, `text-secondary`, `text-tertiary`, `accent-text`, `danger` sur `surface-page` et `surface-raised`, dans les deux thèmes ; texte sur accent et sur surface inversée.
 - **Éléments graphiques (1.4.11, ≥ 3:1)** : accent, anneau de focus, couleurs de statut.
-- **En attente de décision** : filets des composants interactifs (`line-strong`, `line-subtle`), 1,4 à 2,3:1 — issue #41.
+- **Bordures des contrôles (1.4.11, ≥ 3:1)** : `--line-control` (anthracite `ink-500` #6B706C, papier #868984) pour champs, listes, bouton secondaire, chips, bouton Menu et fermeture de modale (#41). Les filets décoratifs (`line-hairline`, `line-subtle`, `line-strong`) restent fins : ils ne délimitent aucun contrôle.
 
 Ajustements faits lors de l'audit (#22) : texte tertiaire anthracite `ink-500` → `ink-400` (#7C827D) ; `laterite-600` #C24A1C → #BC481B (texte d'accent sur papier) ; statut « Disponible » sur papier #2E9C61.
