@@ -1,8 +1,8 @@
 # Baara tɔw
 
-> Nin sɛbɛn in dilanna otomatiki la · 2026-10-25 20:22 UTC
+> Nin sɛbɛn in dilanna otomatiki la · 2026-10-25 20:23 UTC
 
-## [v0.2.0](https://github.com/Nyema-R-D/DesSys/milestone/3) — ■■■■■■■■■■ 100 %
+## [v0.2.0](https://github.com/Nyema-R-D/DesSys/milestone/3) — ■■■■■■■■□□ 83 %
 
 Applications métier · Baarakɛ app — composants de données et de feedback pour les apps et outils internes, mode hors ligne.
 
