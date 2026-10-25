@@ -1,13 +1,6 @@
 # Baara tɔw
 
-> Nin sɛbɛn in dilanna otomatiki la · 2026-10-25 20:38 UTC
-
-## [v0.3.0](https://github.com/Nyema-R-D/DesSys/milestone/4) — ■■■■■■■■■■ 100 %
-
-Multi-framework — @nyema-r-d/vue sur les mêmes tokens et CSS.
-
-- [x] [#37](https://github.com/Nyema-R-D/DesSys/issues/37) feat(css): extraire le CSS des composants dans @nyema-r-d/css · `type:feat` `area:react` `priority:high`
-- [x] [#19](https://github.com/Nyema-R-D/DesSys/issues/19) feat: package @nyema-r-d/vue · `type:feat` `area:react` `priority:medium`
+> Nin sɛbɛn in dilanna otomatiki la · 2026-10-25 20:40 UTC
 
 ## [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) — □□□□□□□□□□ 0 %
 
