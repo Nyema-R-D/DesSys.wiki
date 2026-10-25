@@ -1,14 +1,15 @@
 # Baara tɔw
 
-> Nin sɛbɛn in dilanna otomatiki la · 2026-10-25 19:17 UTC
+> Nin sɛbɛn in dilanna otomatiki la · 2026-10-25 19:23 UTC
 
-## [v0.1.0](https://github.com/Nyema-R-D/DesSys/milestone/2) — ■□□□□□□□□□ 13 %
+## [v0.1.0](https://github.com/Nyema-R-D/DesSys/milestone/2) — ■□□□□□□□□□ 11 %
 
 Site officiel · Site fɔlɔ — composants de la page d'accueil (Site NYEMA.dc.html), polices auto-hébergées, tests a11y et visuels en CI.
 
 - [ ] [#13](https://github.com/Nyema-R-D/DesSys/issues/13) ci: tests d'accessibilité automatisés des stories · `type:ci` `a11y` `priority:high`
 - [ ] [#8](https://github.com/Nyema-R-D/DesSys/issues/8) feat(react): hero avec grille de signaux animée · `type:feat` `area:react` `priority:high`
 - [ ] [#7](https://github.com/Nyema-R-D/DesSys/issues/7) feat(react): en-tête et navigation du site · `type:feat` `area:react` `priority:high`
+- [ ] [#31](https://github.com/Nyema-R-D/DesSys/issues/31) feat(react): carte d'offre, étiquette et badge de statut sans cadre · `type:feat` `area:react` `priority:medium`
 - [ ] [#14](https://github.com/Nyema-R-D/DesSys/issues/14) ci: régression visuelle · `type:ci` `area:react` `priority:medium`
 - [ ] [#12](https://github.com/Nyema-R-D/DesSys/issues/12) feat(tokens): polices auto-hébergées · `type:feat` `area:tokens` `priority:medium`
 - [ ] [#10](https://github.com/Nyema-R-D/DesSys/issues/10) feat(react): formulaire de contact — Select, Checkbox, Radio · `type:feat` `area:react` `priority:medium`
