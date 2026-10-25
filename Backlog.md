@@ -1,14 +1,14 @@
 # Backlog
 
-> Page générée automatiquement · 2026-10-25 20:56 UTC
+> Page générée automatiquement · 2026-10-25 21:09 UTC
 
-## [v0.4.0](https://github.com/Nyema-R-D/DesSys/milestone/6) — □□□□□□□□□□ 0 %
+## [v0.4.0](https://github.com/Nyema-R-D/DesSys/milestone/6) — ■■■■■■■■■■ 100 %
 
 Préparation 1.0 · 1.0 labɛnni — audit de contraste automatisé, politique de dépréciation outillée, parité Vue complète. La 1.0 reste conditionnée aux décisions des fondateurs (#20, #21, #41) et à la relecture du bamanankan (#23).
 
-- [ ] [#22](https://github.com/Nyema-R-D/DesSys/issues/22) a11y: audit des contrastes AA · `area:tokens` `a11y` `priority:high`
-- [ ] [#38](https://github.com/Nyema-R-D/DesSys/issues/38) feat(vue): parité complète avec @nyema-r-d/react · `type:feat` `priority:medium`
-- [ ] [#24](https://github.com/Nyema-R-D/DesSys/issues/24) docs: politique de dépréciation et guides de migration · `type:docs` `priority:medium`
+- [x] [#22](https://github.com/Nyema-R-D/DesSys/issues/22) a11y: audit des contrastes AA · `area:tokens` `a11y` `priority:high`
+- [x] [#38](https://github.com/Nyema-R-D/DesSys/issues/38) feat(vue): parité complète avec @nyema-r-d/react · `type:feat` `priority:medium`
+- [x] [#24](https://github.com/Nyema-R-D/DesSys/issues/24) docs: politique de dépréciation et guides de migration · `type:docs` `priority:medium`
 
 ## [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) — □□□□□□□□□□ 0 %
 
