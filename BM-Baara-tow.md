@@ -1,6 +1,6 @@
 # Baara tɔw
 
-> Nin sɛbɛn in dilanna otomatiki la · 2026-10-27 07:08 UTC
+> Nin sɛbɛn in dilanna otomatiki la · 2026-10-27 07:09 UTC
 
 ## [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) — ■■■■■■■■□□ 83 %
 
@@ -15,7 +15,14 @@ Stable · A sabatilen — marque validée par les fondateurs, bamanankan relu, c
 
 Outillage — composants de formulaire et de navigation, export des tokens pour les designers, kit de démarrage des outils de l'écosystème. Développé sur la branche next pendant la relecture 1.0.
 
+- [ ] [#54](https://github.com/Nyema-R-D/DesSys/issues/54) feat(create): kit de démarrage pnpm create @nyema-r-d/app · `type:feat` `area:repo` `priority:high`
+- [ ] [#49](https://github.com/Nyema-R-D/DesSys/issues/49) feat: Textarea et Switch · `type:feat` `area:react` `priority:high`
+- [ ] [#48](https://github.com/Nyema-R-D/DesSys/issues/48) feat(tokens): export W3C DTCG et Tokens Studio · `type:feat` `area:tokens` `priority:high`
 - [ ] [#47](https://github.com/Nyema-R-D/DesSys/issues/47) ci: branche d'intégration next pendant le gel de la 1.0 · `type:ci` `area:repo` `priority:high`
+- [ ] [#53](https://github.com/Nyema-R-D/DesSys/issues/53) feat: Tooltip et Menu · `type:feat` `area:react` `priority:medium`
+- [ ] [#52](https://github.com/Nyema-R-D/DesSys/issues/52) feat: Breadcrumb, Accordion et Skeleton · `type:feat` `area:react` `priority:medium`
+- [ ] [#51](https://github.com/Nyema-R-D/DesSys/issues/51) feat: Fieldset et FormRow pour la mise en page des formulaires · `type:feat` `area:react` `priority:medium`
+- [ ] [#50](https://github.com/Nyema-R-D/DesSys/issues/50) feat: FileUpload et DateField · `type:feat` `area:react` `priority:medium`
 
 ## Jalon tɛ min na
 
