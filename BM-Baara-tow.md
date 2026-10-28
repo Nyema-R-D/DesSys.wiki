@@ -1,6 +1,6 @@
 # Baara tɔw
 
-> Nin sɛbɛn in dilanna otomatiki la · 2026-10-27 12:35 UTC
+> Nin sɛbɛn in dilanna otomatiki la · 2026-10-28 10:56 UTC
 
 ## [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) — ■■■■■■■■■□ 86 %
 
@@ -11,7 +11,7 @@ Stable · A sabatilen — marque validée par les fondateurs, bamanankan relu, c
 - [x] [#21](https://github.com/Nyema-R-D/DesSys/issues/21) design: arbitrer l'échelle typographique · `type:design` `area:tokens` `priority:medium`
 - [ ] [#23](https://github.com/Nyema-R-D/DesSys/issues/23) docs: relecture du bamanankan par un locuteur natif · `type:docs` `i18n:bm` `priority:high`
 
-## [v1.1.0](https://github.com/Nyema-R-D/DesSys/milestone/7) — ■■■■□□□□□□ 40 %
+## [v1.1.0](https://github.com/Nyema-R-D/DesSys/milestone/7) — ■■■■■□□□□□ 53 %
 
 Outillage — composants de formulaire et de navigation, export des tokens pour les designers, kit de démarrage des outils de l'écosystème. Développé sur la branche next pendant la relecture 1.0.
 
