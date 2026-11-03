@@ -1,8 +1,8 @@
 # Baara tɔw
 
-> Nin sɛbɛn in dilanna otomatiki la · 2026-11-03 10:00 UTC
+> Nin sɛbɛn in dilanna otomatiki la · 2026-11-03 10:04 UTC
 
-## [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) — ■■■■■■■■□□ 75 %
+## [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) — ■■■■■■■■□□ 83 %
 
 Stable · A sabatilen — marque validée par les fondateurs, bamanankan relu, contrastes audités, politique de dépréciation.
 
