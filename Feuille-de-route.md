@@ -10,7 +10,7 @@
 | [v0.3.0](https://github.com/Nyema-R-D/DesSys/milestone/4) | Livré | ■■■■■■■■■■ 100 % | 0 ouvertes · 3 fermées | 2027-03-31 |
 | [v0.4.0](https://github.com/Nyema-R-D/DesSys/milestone/6) | Livré | ■■■■■■■■■■ 100 % | 0 ouvertes · 4 fermées | 2026-10-31 |
 | [v0.5.0](https://github.com/Nyema-R-D/DesSys/milestone/7) | Livré | ■■■■■■■■■■ 100 % | 0 ouvertes · 15 fermées | 2026-11-03 |
-| [v0.6.0](https://github.com/Nyema-R-D/DesSys/milestone/8) | Planifié | □□□□□□□□□□ 0 % | 0 ouvertes · 0 fermées | — |
+| [v0.6.0](https://github.com/Nyema-R-D/DesSys/milestone/8) | Planifié | □□□□□□□□□□ 0 % | 4 ouvertes · 0 fermées | — |
 | [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) | En cours | ■■■■■■■■■□ 87 % | 2 ouvertes · 13 fermées | 2027-06-30 |
 
 ### v0.0.1
@@ -39,7 +39,7 @@ Outillage — composants de formulaire et de navigation, export des tokens pour 
 
 ### v0.6.0
 
-Apps métier · Baarakɛ app 2 — recherche dans les longues listes, messages persistants, progression des envois et de la synchronisation, panneau latéral et formulaires en étapes.
+Apps métier — recherche dans les longues listes, messages persistants, progression des envois et de la synchronisation, panneau latéral et formulaires en étapes.
 
 ### v1.0.0
 
