@@ -1,6 +1,6 @@
 # Backlog
 
-> Page générée automatiquement · 2026-11-03 10:47 UTC
+> Page générée automatiquement · 2026-11-03 10:50 UTC
 
 ## [v0.6.0](https://github.com/Nyema-R-D/DesSys/milestone/8) — □□□□□□□□□□ 0 %
 
@@ -11,7 +11,7 @@ Apps métier — recherche dans les longues listes, messages persistants, progre
 - [ ] [#74](https://github.com/Nyema-R-D/DesSys/issues/74) feat: panneau latéral (Drawer) et Stepper · `type:feat` `area:react` `priority:medium` `area:vue` `area:css`
 - [ ] [#73](https://github.com/Nyema-R-D/DesSys/issues/73) feat: barre de progression et indicateur de chargement · `type:feat` `area:react` `priority:medium` `area:vue` `area:css`
 
-## [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) — ■■■■■■■■■□ 87 %
+## [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) — ■■■■■■■■■□ 93 %
 
 Stable · A sabatilen — marque validée par les fondateurs, bamanankan relu, contrastes audités, politique de dépréciation.
 
