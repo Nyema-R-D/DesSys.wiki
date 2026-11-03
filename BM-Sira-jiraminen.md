@@ -1,6 +1,6 @@
 # Sira jiraminɛn
 
-> Nin sɛbɛn in dilanna otomatiki la · 2026-11-03 10:37 UTC
+> Nin sɛbɛn in dilanna otomatiki la · 2026-11-03 10:38 UTC
 
 | Version | État | Progression | Issues | waati laban |
 |---|---|---|---|---|
@@ -9,7 +9,7 @@
 | [v0.2.0](https://github.com/Nyema-R-D/DesSys/milestone/3) | A bɔra | ■■■■■■■■■■ 100 % | 0 dayɛlɛlen · 6 datugulen | 2027-01-31 |
 | [v0.3.0](https://github.com/Nyema-R-D/DesSys/milestone/4) | A bɔra | ■■■■■■■■■■ 100 % | 0 dayɛlɛlen · 3 datugulen | 2027-03-31 |
 | [v0.4.0](https://github.com/Nyema-R-D/DesSys/milestone/6) | A bɔra | ■■■■■■■■■■ 100 % | 0 dayɛlɛlen · 4 datugulen | 2026-10-31 |
-| [v0.5.0](https://github.com/Nyema-R-D/DesSys/milestone/7) | A bɛ ka kɛ | ■■■■■■■■■■ 100 % | 0 dayɛlɛlen · 15 datugulen | 2027-09-29 |
+| [v0.5.0](https://github.com/Nyema-R-D/DesSys/milestone/7) | A bɛ ka kɛ | ■■■■■■■■■■ 100 % | 0 dayɛlɛlen · 15 datugulen | 2026-11-03 |
 | [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) | A bɛ ka kɛ | ■■■■■■■■■□ 93 % | 1 dayɛlɛlen · 13 datugulen | 2027-06-30 |
 
 ### v0.0.1
