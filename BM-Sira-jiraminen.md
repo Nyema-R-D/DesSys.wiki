@@ -1,6 +1,6 @@
 # Sira jiraminɛn
 
-> Nin sɛbɛn in dilanna otomatiki la · 2026-11-03 10:18 UTC
+> Nin sɛbɛn in dilanna otomatiki la · 2026-11-03 10:37 UTC
 
 | Version | État | Progression | Issues | waati laban |
 |---|---|---|---|---|
@@ -9,8 +9,8 @@
 | [v0.2.0](https://github.com/Nyema-R-D/DesSys/milestone/3) | A bɔra | ■■■■■■■■■■ 100 % | 0 dayɛlɛlen · 6 datugulen | 2027-01-31 |
 | [v0.3.0](https://github.com/Nyema-R-D/DesSys/milestone/4) | A bɔra | ■■■■■■■■■■ 100 % | 0 dayɛlɛlen · 3 datugulen | 2027-03-31 |
 | [v0.4.0](https://github.com/Nyema-R-D/DesSys/milestone/6) | A bɔra | ■■■■■■■■■■ 100 % | 0 dayɛlɛlen · 4 datugulen | 2026-10-31 |
+| [v0.5.0](https://github.com/Nyema-R-D/DesSys/milestone/7) | A bɛ ka kɛ | ■■■■■■■■■■ 100 % | 0 dayɛlɛlen · 15 datugulen | 2027-09-29 |
 | [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) | A bɛ ka kɛ | ■■■■■■■■■□ 93 % | 1 dayɛlɛlen · 13 datugulen | 2027-06-30 |
-| [v1.1.0](https://github.com/Nyema-R-D/DesSys/milestone/7) | A bɛ ka kɛ | ■■■■■■■■■■ 100 % | 0 dayɛlɛlen · 15 datugulen | 2027-09-29 |
 
 ### v0.0.1
 
@@ -32,10 +32,10 @@ Multi-framework — @nyema-r-d/vue sur les mêmes tokens et CSS.
 
 Préparation 1.0 · 1.0 labɛnni — audit de contraste automatisé, politique de dépréciation outillée, parité Vue complète. La 1.0 reste conditionnée aux décisions des fondateurs (#20, #21, #41) et à la relecture du bamanankan (#23).
 
+### v0.5.0
+
+Outillage — composants de formulaire et de navigation, export des tokens pour les designers, kit de démarrage des outils de l'écosystème. Développé sur la branche next, publié en 0.5.0 sans attendre la relecture 1.0.
+
 ### v1.0.0
 
 Stable · A sabatilen — marque validée par les fondateurs, bamanankan relu, contrastes audités, politique de dépréciation.
-
-### v1.1.0
-
-Outillage — composants de formulaire et de navigation, export des tokens pour les designers, kit de démarrage des outils de l'écosystème. Développé sur la branche next pendant la relecture 1.0.

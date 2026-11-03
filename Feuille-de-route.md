@@ -1,6 +1,6 @@
 # Feuille de route
 
-> Page générée automatiquement · 2026-11-03 10:18 UTC
+> Page générée automatiquement · 2026-11-03 10:37 UTC
 
 | Version | État | Progression | Issues | échéance |
 |---|---|---|---|---|
@@ -9,8 +9,8 @@
 | [v0.2.0](https://github.com/Nyema-R-D/DesSys/milestone/3) | Livré | ■■■■■■■■■■ 100 % | 0 ouvertes · 6 fermées | 2027-01-31 |
 | [v0.3.0](https://github.com/Nyema-R-D/DesSys/milestone/4) | Livré | ■■■■■■■■■■ 100 % | 0 ouvertes · 3 fermées | 2027-03-31 |
 | [v0.4.0](https://github.com/Nyema-R-D/DesSys/milestone/6) | Livré | ■■■■■■■■■■ 100 % | 0 ouvertes · 4 fermées | 2026-10-31 |
+| [v0.5.0](https://github.com/Nyema-R-D/DesSys/milestone/7) | En cours | ■■■■■■■■■■ 100 % | 0 ouvertes · 15 fermées | 2027-09-29 |
 | [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) | En cours | ■■■■■■■■■□ 93 % | 1 ouvertes · 13 fermées | 2027-06-30 |
-| [v1.1.0](https://github.com/Nyema-R-D/DesSys/milestone/7) | En cours | ■■■■■■■■■■ 100 % | 0 ouvertes · 15 fermées | 2027-09-29 |
 
 ### v0.0.1
 
@@ -32,10 +32,10 @@ Multi-framework — @nyema-r-d/vue sur les mêmes tokens et CSS.
 
 Préparation 1.0 · 1.0 labɛnni — audit de contraste automatisé, politique de dépréciation outillée, parité Vue complète. La 1.0 reste conditionnée aux décisions des fondateurs (#20, #21, #41) et à la relecture du bamanankan (#23).
 
+### v0.5.0
+
+Outillage — composants de formulaire et de navigation, export des tokens pour les designers, kit de démarrage des outils de l'écosystème. Développé sur la branche next, publié en 0.5.0 sans attendre la relecture 1.0.
+
 ### v1.0.0
 
 Stable · A sabatilen — marque validée par les fondateurs, bamanankan relu, contrastes audités, politique de dépréciation.
-
-### v1.1.0
-
-Outillage — composants de formulaire et de navigation, export des tokens pour les designers, kit de démarrage des outils de l'écosystème. Développé sur la branche next pendant la relecture 1.0.
