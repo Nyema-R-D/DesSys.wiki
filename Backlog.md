@@ -1,8 +1,8 @@
 # Backlog
 
-> Page générée automatiquement · 2026-11-02 13:02 UTC
+> Page générée automatiquement · 2026-11-03 10:00 UTC
 
-## [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) — ■■■■■■■■■□ 86 %
+## [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) — ■■■■■■■■□□ 75 %
 
 Stable · A sabatilen — marque validée par les fondateurs, bamanankan relu, contrastes audités, politique de dépréciation.
 
