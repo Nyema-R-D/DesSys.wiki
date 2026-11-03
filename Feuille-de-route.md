@@ -1,6 +1,6 @@
 # Feuille de route
 
-> Page générée automatiquement · 2026-11-03 10:40 UTC
+> Page générée automatiquement · 2026-11-03 10:46 UTC
 
 | Version | État | Progression | Issues | échéance |
 |---|---|---|---|---|
@@ -10,7 +10,8 @@
 | [v0.3.0](https://github.com/Nyema-R-D/DesSys/milestone/4) | Livré | ■■■■■■■■■■ 100 % | 0 ouvertes · 3 fermées | 2027-03-31 |
 | [v0.4.0](https://github.com/Nyema-R-D/DesSys/milestone/6) | Livré | ■■■■■■■■■■ 100 % | 0 ouvertes · 4 fermées | 2026-10-31 |
 | [v0.5.0](https://github.com/Nyema-R-D/DesSys/milestone/7) | Livré | ■■■■■■■■■■ 100 % | 0 ouvertes · 15 fermées | 2026-11-03 |
-| [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) | En cours | ■■■■■■■■■□ 93 % | 1 ouvertes · 13 fermées | 2027-06-30 |
+| [v0.6.0](https://github.com/Nyema-R-D/DesSys/milestone/8) | Planifié | □□□□□□□□□□ 0 % | 0 ouvertes · 0 fermées | — |
+| [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) | En cours | ■■■■■■■■■□ 87 % | 2 ouvertes · 13 fermées | 2027-06-30 |
 
 ### v0.0.1
 
@@ -35,6 +36,10 @@ Préparation 1.0 · 1.0 labɛnni — audit de contraste automatisé, politique d
 ### v0.5.0
 
 Outillage — composants de formulaire et de navigation, export des tokens pour les designers, kit de démarrage des outils de l'écosystème. Développé sur la branche next, publié en 0.5.0 sans attendre la relecture 1.0.
+
+### v0.6.0
+
+Apps métier · Baarakɛ app 2 — recherche dans les longues listes, messages persistants, progression des envois et de la synchronisation, panneau latéral et formulaires en étapes.
 
 ### v1.0.0
 

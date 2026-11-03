@@ -1,8 +1,14 @@
 # Backlog
 
-> Page générée automatiquement · 2026-11-03 10:40 UTC
+> Page générée automatiquement · 2026-11-03 10:46 UTC
 
-## [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) — ■■■■■■■■■□ 93 %
+## [v0.6.0](https://github.com/Nyema-R-D/DesSys/milestone/8) — □□□□□□□□□□ 0 %
+
+Apps métier · Baarakɛ app 2 — recherche dans les longues listes, messages persistants, progression des envois et de la synchronisation, panneau latéral et formulaires en étapes.
+
+Rien pour l’instant.
+
+## [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) — ■■■■■■■■■□ 87 %
 
 Stable · A sabatilen — marque validée par les fondateurs, bamanankan relu, contrastes audités, politique de dépréciation.
 

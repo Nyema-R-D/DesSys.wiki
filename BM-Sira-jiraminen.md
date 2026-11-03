@@ -1,6 +1,6 @@
 # Sira jiraminɛn
 
-> Nin sɛbɛn in dilanna otomatiki la · 2026-11-03 10:40 UTC
+> Nin sɛbɛn in dilanna otomatiki la · 2026-11-03 10:46 UTC
 
 | Version | État | Progression | Issues | waati laban |
 |---|---|---|---|---|
@@ -10,7 +10,8 @@
 | [v0.3.0](https://github.com/Nyema-R-D/DesSys/milestone/4) | A bɔra | ■■■■■■■■■■ 100 % | 0 dayɛlɛlen · 3 datugulen | 2027-03-31 |
 | [v0.4.0](https://github.com/Nyema-R-D/DesSys/milestone/6) | A bɔra | ■■■■■■■■■■ 100 % | 0 dayɛlɛlen · 4 datugulen | 2026-10-31 |
 | [v0.5.0](https://github.com/Nyema-R-D/DesSys/milestone/7) | A bɔra | ■■■■■■■■■■ 100 % | 0 dayɛlɛlen · 15 datugulen | 2026-11-03 |
-| [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) | A bɛ ka kɛ | ■■■■■■■■■□ 93 % | 1 dayɛlɛlen · 13 datugulen | 2027-06-30 |
+| [v0.6.0](https://github.com/Nyema-R-D/DesSys/milestone/8) | A labɛnnen don | □□□□□□□□□□ 0 % | 0 dayɛlɛlen · 0 datugulen | — |
+| [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) | A bɛ ka kɛ | ■■■■■■■■■□ 87 % | 2 dayɛlɛlen · 13 datugulen | 2027-06-30 |
 
 ### v0.0.1
 
@@ -35,6 +36,10 @@ Préparation 1.0 · 1.0 labɛnni — audit de contraste automatisé, politique d
 ### v0.5.0
 
 Outillage — composants de formulaire et de navigation, export des tokens pour les designers, kit de démarrage des outils de l'écosystème. Développé sur la branche next, publié en 0.5.0 sans attendre la relecture 1.0.
+
+### v0.6.0
+
+Apps métier · Baarakɛ app 2 — recherche dans les longues listes, messages persistants, progression des envois et de la synchronisation, panneau latéral et formulaires en étapes.
 
 ### v1.0.0
 
