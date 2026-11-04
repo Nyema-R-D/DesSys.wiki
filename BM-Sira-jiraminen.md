@@ -1,6 +1,6 @@
 # Sira jiraminɛn
 
-> Nin sɛbɛn in dilanna otomatiki la · 2026-11-04 13:59 UTC
+> Nin sɛbɛn in dilanna otomatiki la · 2026-11-04 14:24 UTC
 
 | Version | État | Progression | Issues | waati laban |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@
 | [v0.4.0](https://github.com/Nyema-R-D/DesSys/milestone/6) | A bɔra | ■■■■■■■■■■ 100 % | 0 dayɛlɛlen · 4 datugulen | 2026-10-31 |
 | [v0.5.0](https://github.com/Nyema-R-D/DesSys/milestone/7) | A bɔra | ■■■■■■■■■■ 100 % | 0 dayɛlɛlen · 15 datugulen | 2026-11-03 |
 | [v0.6.0](https://github.com/Nyema-R-D/DesSys/milestone/8) | A bɔra | ■■■■■■■■■■ 100 % | 0 dayɛlɛlen · 9 datugulen | — |
+| [v0.7.0](https://github.com/Nyema-R-D/DesSys/milestone/9) | A labɛnnen don | □□□□□□□□□□ 0 % | 4 dayɛlɛlen · 0 datugulen | — |
 | [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) | A bɛ ka kɛ | ■■■■■■■■■□ 94 % | 1 dayɛlɛlen · 17 datugulen | 2027-06-30 |
 
 ### v0.0.1
@@ -40,6 +41,10 @@ Outillage — composants de formulaire et de navigation, export des tokens pour 
 ### v0.6.0
 
 Apps métier — recherche dans les longues listes, messages persistants, progression des envois et de la synchronisation, panneau latéral et formulaires en étapes.
+
+### v0.7.0
+
+Composants pour la console Edge : liens de routeur, VideoFrame, PolygonEditor, thème Keycloak.
 
 ### v1.0.0
 

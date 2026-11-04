@@ -1,6 +1,6 @@
 # Feuille de route
 
-> Page générée automatiquement · 2026-11-04 13:59 UTC
+> Page générée automatiquement · 2026-11-04 14:24 UTC
 
 | Version | État | Progression | Issues | échéance |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@
 | [v0.4.0](https://github.com/Nyema-R-D/DesSys/milestone/6) | Livré | ■■■■■■■■■■ 100 % | 0 ouvertes · 4 fermées | 2026-10-31 |
 | [v0.5.0](https://github.com/Nyema-R-D/DesSys/milestone/7) | Livré | ■■■■■■■■■■ 100 % | 0 ouvertes · 15 fermées | 2026-11-03 |
 | [v0.6.0](https://github.com/Nyema-R-D/DesSys/milestone/8) | Livré | ■■■■■■■■■■ 100 % | 0 ouvertes · 9 fermées | — |
+| [v0.7.0](https://github.com/Nyema-R-D/DesSys/milestone/9) | Planifié | □□□□□□□□□□ 0 % | 4 ouvertes · 0 fermées | — |
 | [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) | En cours | ■■■■■■■■■□ 94 % | 1 ouvertes · 17 fermées | 2027-06-30 |
 
 ### v0.0.1
@@ -40,6 +41,10 @@ Outillage — composants de formulaire et de navigation, export des tokens pour 
 ### v0.6.0
 
 Apps métier — recherche dans les longues listes, messages persistants, progression des envois et de la synchronisation, panneau latéral et formulaires en étapes.
+
+### v0.7.0
+
+Composants pour la console Edge : liens de routeur, VideoFrame, PolygonEditor, thème Keycloak.
 
 ### v1.0.0
 
