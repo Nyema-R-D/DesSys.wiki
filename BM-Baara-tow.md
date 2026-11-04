@@ -2,7 +2,7 @@
 
 > Nin sɛbɛn in dilanna otomatiki la · 2026-11-04 15:08 UTC
 
-## [v0.7.0](https://github.com/Nyema-R-D/DesSys/milestone/9) — ■■■■■■■■□□ 75 %
+## [v0.7.0](https://github.com/Nyema-R-D/DesSys/milestone/9) — ■■■■■■■□□□ 67 %
 
 Composants pour la console Edge : liens de routeur, VideoFrame, PolygonEditor, thème Keycloak.
 
