@@ -1,15 +1,15 @@
 # Backlog
 
-> Page générée automatiquement · 2026-11-04 14:53 UTC
+> Page générée automatiquement · 2026-11-04 14:55 UTC
 
-## [v0.7.0](https://github.com/Nyema-R-D/DesSys/milestone/9) — □□□□□□□□□□ 0 %
+## [v0.7.0](https://github.com/Nyema-R-D/DesSys/milestone/9) — ■■■□□□□□□□ 25 %
 
 Composants pour la console Edge : liens de routeur, VideoFrame, PolygonEditor, thème Keycloak.
 
+- [x] [#87](https://github.com/Nyema-R-D/DesSys/issues/87) feat: router-aware links in SiteHeader · `type:feat` `area:react`
 - [ ] [#90](https://github.com/Nyema-R-D/DesSys/issues/90) feat: NYEMA login theme for Keycloak · `type:feat`
 - [ ] [#89](https://github.com/Nyema-R-D/DesSys/issues/89) feat(react): VideoFrame around the native video element · `type:feat` `area:react`
 - [ ] [#88](https://github.com/Nyema-R-D/DesSys/issues/88) feat(react): PolygonEditor for zones drawn on an image · `type:feat` `area:react`
-- [ ] [#87](https://github.com/Nyema-R-D/DesSys/issues/87) feat: router-aware links in SiteHeader · `type:feat` `area:react`
 
 ## [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) — ■■■■■■■■■□ 94 %
 
