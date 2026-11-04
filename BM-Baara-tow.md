@@ -1,6 +1,6 @@
 # Baara tɔw
 
-> Nin sɛbɛn in dilanna otomatiki la · 2026-11-03 19:29 UTC
+> Nin sɛbɛn in dilanna otomatiki la · 2026-11-04 08:32 UTC
 
 ## [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) — ■■■■■■■■■□ 94 %
 
@@ -15,4 +15,5 @@ Stable · A sabatilen — marque validée par les fondateurs, bamanankan relu, c
 
 - [ ] [#86](https://github.com/Nyema-R-D/DesSys/issues/86) docs(create): rappeler read:packages et l'accès Actions des paquets à la création · `type:docs` `priority:medium` `area:create`
 - [ ] [#85](https://github.com/Nyema-R-D/DesSys/issues/85) feat(create): exempter @nyema-r-d/* du délai de publication de pnpm · `type:feat` `priority:medium` `area:create`
+- [ ] [#87](https://github.com/Nyema-R-D/DesSys/issues/87) feat: router-aware links in SiteHeader · `type:feat` `area:react`
 - [ ] [#26](https://github.com/Nyema-R-D/DesSys/issues/26) Tableau de bord · Baara jiracogo · `pinned`
