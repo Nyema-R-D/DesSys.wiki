@@ -1,13 +1,6 @@
 # Baara tɔw
 
-> Nin sɛbɛn in dilanna otomatiki la · 2026-11-05 10:32 UTC
-
-## [v0.7.1](https://github.com/Nyema-R-D/DesSys/milestone/10) — ■■■■■■■■■■ 100 %
-
-Corrections de mise en page de VideoFrame et PolygonEditor remontées par la console.
-
-- [x] [#98](https://github.com/Nyema-R-D/DesSys/issues/98) fix(react): PolygonEditor reserves its status line · `type:fix` `area:react`
-- [x] [#97](https://github.com/Nyema-R-D/DesSys/issues/97) fix(react): VideoFrame fills the width of its container · `type:fix` `area:react`
+> Nin sɛbɛn in dilanna otomatiki la · 2026-11-05 10:48 UTC
 
 ## [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) — ■■■■■■■■■□ 94 %
 
