@@ -1,6 +1,6 @@
 # Feuille de route
 
-> Page générée automatiquement · 2026-11-16 13:18 UTC
+> Page générée automatiquement · 2026-11-17 14:03 UTC
 
 | Version | État | Progression | Issues | échéance |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@
 | [v0.6.0](https://github.com/Nyema-R-D/DesSys/milestone/8) | Livré | ■■■■■■■■■■ 100 % | 0 ouvertes · 9 fermées | — |
 | [v0.7.0](https://github.com/Nyema-R-D/DesSys/milestone/9) | Livré | ■■■■■■■■■■ 100 % | 0 ouvertes · 9 fermées | — |
 | [v0.7.1](https://github.com/Nyema-R-D/DesSys/milestone/10) | Livré | ■■■■■■■■■■ 100 % | 0 ouvertes · 3 fermées | — |
-| [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) | En cours | ■■■■■■■□□□ 65 % | 9 ouvertes · 17 fermées | 2027-06-30 |
+| [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) | En cours | ■■■■■■■□□□ 70 % | 10 ouvertes · 23 fermées | 2027-06-30 |
 
 ### v0.0.1
 
