@@ -1,6 +1,6 @@
 # Feuille de route
 
-> Page générée automatiquement · 2026-11-17 14:03 UTC
+> Page générée automatiquement · 2026-11-18 13:38 UTC
 
 | Version | État | Progression | Issues | échéance |
 |---|---|---|---|---|
