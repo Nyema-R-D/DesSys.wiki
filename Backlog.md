@@ -1,6 +1,6 @@
 # Backlog
 
-> Page générée automatiquement · 2026-11-30 16:30 UTC
+> Page générée automatiquement · 2026-12-01 23:24 UTC
 
 ## [v1.0.0](https://github.com/Nyema-R-D/DesSys/milestone/5) — ■■■■■■■□□□ 71 %
 
